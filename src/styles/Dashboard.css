@@ -1,0 +1,75 @@
+.dashboard {
+  background-color: #f0fdf4;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  font-family: Arial, sans-serif;
+  text-align: center;
+  gap: 2rem;
+}
+
+.dashboard h1 {
+  color: #16a34a;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.dashboard p {
+  color: #374151;
+  font-size: 1.1rem;
+}
+
+.dashboard-sections {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .dashboard-sections {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.dashboard-section {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.dashboard-section h2 {
+  color: #16a34a;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard-section img {
+  max-width: 100%;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard-section button {
+  background-color: #16a34a;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: transform 0.2s, background-color 0.3s;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-section button:hover {
+  background-color: #15803d;
+  transform: scale(1.05);
+}

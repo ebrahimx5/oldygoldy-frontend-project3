@@ -1,0 +1,67 @@
+.signin {
+  background-color: #f5f0e6;
+  color: #3e2c1c;
+  font-family: "Georgia", serif;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border: 1px solid #a67c52;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(62, 44, 28, 0.3);
+}
+
+.signin h1 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #d4af37;
+  margin-bottom: 25px;
+}
+
+.signin form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signin label {
+  font-weight: bold;
+  color: #3e2c1c;
+  margin-bottom: 5px;
+}
+
+.signin input {
+  padding: 10px;
+  border: 1px solid #a67c52;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.signin input:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 5px #d4af37;
+}
+
+.signin button {
+  background-color: #a67c52;
+  color: #fff8dc;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.signin button:hover {
+  background-color: #d4af37;
+  color: #3e2c1c;
+}
+
+.signin p[role="alert"] {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
